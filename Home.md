@@ -1,1 +1,2 @@
-Welcome to the Palit-Yunit wiki!
+Maligayang pagdating sa Palit-Yunit wiki!
+
